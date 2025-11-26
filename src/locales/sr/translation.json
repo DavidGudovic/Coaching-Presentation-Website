@@ -1,0 +1,30 @@
+{
+  "nav": {
+    "home": "Naslovna",
+    "about": "O Meni",
+    "resources": "Besplatni resursi",
+    "programme": "Program"
+  },
+  "landing": {
+    "hero": {
+      "title": "Transformiši Svoj Život Danas",
+      "subtitle": "Pridruži se mojoj coaching praksi i otkrij svoj puni potencijal.",
+      "cta": "Započni Sada"
+    }
+  },
+  "about": {
+    "title": "O Meni",
+    "intro": "Ja sam Jelena Rajković, agile coach i mentor sa velikim iskustvom u karijernim tranzicijama i tako to"
+  },
+  "resources": {
+    "title": "Besplatni Resursi",
+    "description": "Preuzmi moje vodiče i alate za lični razvoj"
+  },
+  "programme": {
+    "title": "Moj Program",
+    "description": "Pridruži se mom sveobuhvatnom coaching programu i započni svoje putovanje transformacije"
+  },
+  "footer": {
+    "copyright": "Jelena Rajković. Sva prava zadržana."
+  }
+}

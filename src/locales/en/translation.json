@@ -1,0 +1,30 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Me",
+    "resources": "Free Resources",
+    "programme": "Programme"
+  },
+  "landing": {
+    "hero": {
+      "title": "Transform Your Life",
+      "subtitle": "Professional coaching to help you achieve your goals",
+      "cta": "Get Started"
+    }
+  },
+  "about": {
+    "title": "About Me",
+    "intro": "Welcome to my coaching practice"
+  },
+  "resources": {
+    "title": "Free Resources",
+    "description": "Explore our collection of free resources"
+  },
+  "programme": {
+    "title": "Our Programme",
+    "description": "Discover how we can work together"
+  },
+  "footer": {
+    "copyright": "All rights reserved"
+  }
+}
